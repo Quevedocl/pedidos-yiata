@@ -1,0 +1,32 @@
+{
+  "routes": [
+    { "path": "/", "title": "Inicio" },
+    { "path": "/buscar", "title": "Buscar comercios" },
+    { "path": "/comercio/:slug", "title": "Comercio" },
+    { "path": "/checkout", "title": "Confirmar pedido" },
+    { "path": "/pedido/:id", "title": "Seguimiento del pedido" },
+    { "path": "/pedidos", "title": "Mis pedidos" },
+    { "path": "/favoritos", "title": "Favoritos" },
+    { "path": "/cuenta", "title": "Mi cuenta" },
+    { "path": "/unete", "title": "Súmate a Al Tiro" },
+    { "path": "/login", "title": "Ingresar" },
+    { "path": "/negocio", "title": "Pedidos del comercio" },
+    { "path": "/negocio/menu", "title": "Menú del comercio" },
+    { "path": "/negocio/ventas", "title": "Ventas del comercio" },
+    { "path": "/negocio/ajustes", "title": "Ajustes del comercio" },
+    { "path": "/repartidor", "title": "Panel del repartidor" },
+    { "path": "/repartidor/historial", "title": "Historial de entregas" },
+    { "path": "/repartidor/ganancias", "title": "Ganancias" },
+    { "path": "/repartidor/perfil", "title": "Perfil del repartidor" },
+    { "path": "/admin", "title": "Resumen de administración" },
+    { "path": "/admin/pedidos", "title": "Pedidos" },
+    { "path": "/admin/comercios", "title": "Comercios" },
+    { "path": "/admin/repartidores", "title": "Repartidores" },
+    { "path": "/admin/clientes", "title": "Clientes" },
+    { "path": "/admin/mapa", "title": "Mapa operativo" },
+    { "path": "/admin/finanzas", "title": "Finanzas" },
+    { "path": "/admin/marketing", "title": "Marketing" },
+    { "path": "/admin/soporte", "title": "Soporte" },
+    { "path": "/admin/seguridad", "title": "Seguridad" }
+  ]
+}
